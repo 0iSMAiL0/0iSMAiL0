@@ -4,8 +4,8 @@ I like the parts of a computer where hardware and software meet: architecture, m
 
 **Projects here**
 
-- [PIM-Compaction](https://github.com/0iSMAiL0/PIM-Compaction): can small processors inside the memory take over memory compaction from the CPU? A simulator and two designs.
-- [MLonMCU-classification-cifar10](https://github.com/0iSMAiL0/MLonMCU-classification-cifar10): image classifiers trained for and measured on two microcontroller AI accelerators.
+- [PIM-Compaction](https://github.com/0iSMAiL0/PIM-Compaction): a simulator for offloading Linux-style memory compaction to processing-in-memory hardware (UPMEM DPUs), and two offload designs.
+- [MLonMCU-classification-cifar10](https://github.com/0iSMAiL0/MLonMCU-classification-cifar10): CIFAR-10 CNNs, quantized and measured on two microcontroller accelerators, the Coral Edge TPU and the MAX78000.
 
 **Elsewhere**
 
