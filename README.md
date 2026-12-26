@@ -1,6 +1,6 @@
 Hi, I'm Ismail. I'm a master's student in electrical engineering at ETH Zurich, and I did my bachelor's at EPFL.
 
-I like the parts of a computer where hardware and software meet: architecture, memory, operating systems and compilers. I'm writing my master's thesis in the SAFARI Research Group, and I'm looking for a PhD or a job from summer 2027.
+I work on computer architecture and systems, mainly memory, operating systems and compilers. I'm writing my master's thesis in the SAFARI Research Group, and I'm looking for a PhD or a job from summer 2027.
 
 **Projects here**
 
